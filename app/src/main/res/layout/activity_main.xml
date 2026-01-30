@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F0F2F5">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/dashboardCard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:strokeWidth="0dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#1A237E"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="System Dashboard"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textAllCaps="true"
+                    android:letterSpacing="0.1"
+                    android:alpha="0.7"/>
+
+                <TextView
+                    android:id="@+id/tvDashboard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="📊 DASHBOARD\n━━━━━━━━━━━━━━━━━━━━\n🎫 Tokens Created: 0\n📝 Bills Printed: 0\n⏳ Pending Tokens: 0\n📋 Queued Customer Bills: 0\n━━━━━━━━━━━━━━━━━━━━\nSystem: Active ✓"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:fontFamily="monospace"
+                    android:lineSpacingExtra="6dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button
+            android:id="@+id/btnConnect"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#4CAF50"
+            android:text="CONNECT PRINTER"
+            android:textColor="@android:color/white"
+            android:visibility="gone"
+            app:cornerRadius="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/dashboardCard" />
+
+        <androidx.constraintlayout.helper.widget.Flow
+            android:id="@+id/buttonFlow"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            app:flow_horizontalGap="8dp"
+            app:flow_verticalGap="8dp"
+            app:flow_maxElementsWrap="4"
+            app:flow_wrapMode="chain"
+            app:constraint_referenced_ids="btn100,btn130,btn120,btn140,btn150,btn160,btn180,btn5,btn10,btn20,btn30,btn40,btn50,btn70,btn80,btn3,btn4"
+            app:layout_constraintTop_toBottomOf="@id/dashboardCard"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <Button android:id="@+id/btn100" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="60dp" android:text="100" android:textColor="#1A237E" app:strokeColor="#D1D9E6"/>
+        <Button android:id="@+id/btn130" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="60dp" android:text="130" android:textColor="#1A237E" app:strokeColor="#D1D9E6"/>
+        <Button android:id="@+id/btn120" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="60dp" android:text="120" android:textColor="#1A237E" app:strokeColor="#D1D9E6"/>
+        <Button android:id="@+id/btn140" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="60dp" android:text="140" android:textColor="#1A237E" app:strokeColor="#D1D9E6"/>
+        <Button android:id="@+id/btn150" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="60dp" android:text="150" android:textColor="#1A237E" app:strokeColor="#D1D9E6"/>
+        <Button android:id="@+id/btn160" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="60dp" android:text="160" android:textColor="#1A237E" app:strokeColor="#D1D9E6"/>
+        <Button android:id="@+id/btn180" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="60dp" android:text="180" android:textColor="#1A237E" app:strokeColor="#D1D9E6"/>
+
+        <Button android:id="@+id/btn5" android:layout_width="0dp" android:layout_height="60dp" android:text="5" android:backgroundTint="#E8EAF6" android:textColor="#3F51B5"/>
+        <Button android:id="@+id/btn10" android:layout_width="0dp" android:layout_height="60dp" android:text="10" android:backgroundTint="#E8EAF6" android:textColor="#3F51B5"/>
+        <Button android:id="@+id/btn20" android:layout_width="0dp" android:layout_height="60dp" android:text="20" android:backgroundTint="#E8EAF6" android:textColor="#3F51B5"/>
+        <Button android:id="@+id/btn30" android:layout_width="0dp" android:layout_height="60dp" android:text="30" android:backgroundTint="#E8EAF6" android:textColor="#3F51B5"/>
+        <Button android:id="@+id/btn40" android:layout_width="0dp" android:layout_height="60dp" android:text="40" android:backgroundTint="#E8EAF6" android:textColor="#3F51B5"/>
+        <Button android:id="@+id/btn50" android:layout_width="0dp" android:layout_height="60dp" android:text="50" android:backgroundTint="#E8EAF6" android:textColor="#3F51B5"/>
+        <Button android:id="@+id/btn70" android:layout_width="0dp" android:layout_height="60dp" android:text="70" android:backgroundTint="#E8EAF6" android:textColor="#3F51B5"/>
+        <Button android:id="@+id/btn80" android:layout_width="0dp" android:layout_height="60dp" android:text="80" android:backgroundTint="#E8EAF6" android:textColor="#3F51B5"/>
+
+        <Button android:id="@+id/btn3" android:layout_width="0dp" android:layout_height="60dp" android:text="3" android:backgroundTint="#FFF3E0" android:textColor="#E65100"/>
+        <Button android:id="@+id/btn4" android:layout_width="0dp" android:layout_height="60dp" android:text="4" android:backgroundTint="#FFF3E0" android:textColor="#E65100"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/summaryCard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="#D1D9E6"
+            app:layout_constraintTop_toBottomOf="@id/buttonFlow"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvItems"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Items:\n"
+                    android:textSize="14sp"
+                    android:textColor="#616161" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="12dp"
+                    android:background="#D1D9E6"/>
+
+                <TextView
+                    android:id="@+id/tvTotal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Total: ₹0"
+                    android:textAlignment="center"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A237E" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="4dp"
+            android:text="Clear"
+            android:backgroundTint="#FFEBEE"
+            android:textColor="#D32F2F"
+            app:cornerRadius="12dp"
+            app:layout_constraintTop_toBottomOf="@id/summaryCard"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btnPrint" />
+
+        <Button
+            android:id="@+id/btnPrint"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="4dp"
+            android:text="Print Bill"
+            android:backgroundTint="#1A237E"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="12dp"
+            app:layout_constraintTop_toTopOf="@id/btnClear"
+            app:layout_constraintStart_toEndOf="@id/btnClear"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/myLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ready - Services running"
+            android:textColor="#9E9E9E"
+            android:textSize="12sp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/btnPrint"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <Button
+            android:id="@+id/btnTotalSale"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:text="VIEW TOTAL SALE"
+            android:textColor="#00796B"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/myLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginBottom="16dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

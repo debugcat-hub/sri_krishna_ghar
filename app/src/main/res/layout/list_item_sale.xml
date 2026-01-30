@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:layout_marginBottom="4dp">
+
+    <TextView
+        android:id="@+id/tvDateTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date Time"
+        android:textSize="14sp"
+        android:textColor="#666"/>
+
+    <TextView
+        android:id="@+id/tvItems"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Items"
+        android:textSize="16sp"
+        android:layout_marginTop="4dp"
+        android:maxLines="2"
+        android:ellipsize="end"/>
+
+    <!-- Gross Amount -->
+    <TextView
+        android:id="@+id/tvGrossAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gross: ₹0"
+        android:textSize="14sp"
+        android:textColor="#2196F3"
+        android:layout_marginTop="4dp"
+        android:visibility="gone"/>
+
+    <!-- Commission -->
+    <TextView
+        android:id="@+id/tvCommission"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Commission: ₹0"
+        android:textSize="14sp"
+        android:textColor="#F44336"
+        android:visibility="gone"/>
+
+    <!-- Net Amount -->
+    <TextView
+        android:id="@+id/tvNetAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Net: ₹0"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#4CAF50"
+        android:layout_marginTop="4dp"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
